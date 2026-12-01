@@ -67,9 +67,3 @@ bind-shader-params.h). Проходов 12, как в crt-royale.slangp.
 
 Оригинальный шейдер: (c) 2014 TroggleMonkey, GPL v2 или новее.
 
-<h2 align="center">Screenshots</h2>
-
-<h3 align="center">Configuration</h3>
-<p align="center">
-  <img src="https://github.com/Darkman99x/crt-royale-shader-for-MAME-0.289/blob/main/screenshots/config-1.png" width="32%">
-</p>
