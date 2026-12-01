@@ -1,0 +1,168 @@
+{
+	"blend": {
+		"equation": "add",
+		"srcColor": "1",
+		"dstColor": "0",
+		"srcAlpha": "1",
+		"dstAlpha": "0"
+	},
+	"depth": {
+		"function": "always",
+		"writeenable": false
+	},
+	"cull": {
+		"mode": "none"
+	},
+	"write": {
+		"rgb": true,
+		"alpha": true
+	},
+	"vertex": "chains/crt-royale/vs_p08",
+	"fragment": "chains/crt-royale/fs_p08",
+	"uniforms": [
+		{
+			"name": "u_tex_size0",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_tex_size1",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_source_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_quad_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_inv_view_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "MASKED_SCANLINES",
+			"type": "int",
+			"values": [
+				0
+			]
+		},
+		{
+			"name": "BLOOM_APPROX",
+			"type": "int",
+			"values": [
+				1
+			]
+		},
+		{
+			"name": "rp_bloom_excess",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_bloom_underestimate_levels",
+			"type": "vec4",
+			"values": [
+				0.8,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_levels_contrast",
+			"type": "vec4",
+			"values": [
+				1,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_num_triads_desired",
+			"type": "vec4",
+			"values": [
+				480,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_sample_mode_desired",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_specify_num_triads",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_triad_size_desired",
+			"type": "vec4",
+			"values": [
+				3,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_type",
+			"type": "vec4",
+			"values": [
+				1,
+				0.0,
+				0.0,
+				0.0
+			]
+		}
+	]
+}

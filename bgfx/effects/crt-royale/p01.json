@@ -1,0 +1,201 @@
+{
+	"blend": {
+		"equation": "add",
+		"srcColor": "1",
+		"dstColor": "0",
+		"srcAlpha": "1",
+		"dstAlpha": "0"
+	},
+	"depth": {
+		"function": "always",
+		"writeenable": false
+	},
+	"cull": {
+		"mode": "none"
+	},
+	"write": {
+		"rgb": true,
+		"alpha": true
+	},
+	"vertex": "chains/crt-royale/vs_p01",
+	"fragment": "chains/crt-royale/fs_p01",
+	"uniforms": [
+		{
+			"name": "u_tex_size0",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_source_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_quad_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_inv_view_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Source",
+			"type": "int",
+			"values": [
+				0
+			]
+		},
+		{
+			"name": "rp_beam_max_shape",
+			"type": "vec4",
+			"values": [
+				4,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_beam_max_sigma",
+			"type": "vec4",
+			"values": [
+				0.3,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_beam_min_shape",
+			"type": "vec4",
+			"values": [
+				2,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_beam_min_sigma",
+			"type": "vec4",
+			"values": [
+				0.02,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_beam_shape_power",
+			"type": "vec4",
+			"values": [
+				0.25,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_beam_spot_power",
+			"type": "vec4",
+			"values": [
+				0.33,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_convergence_offset_y_b",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_convergence_offset_y_g",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_convergence_offset_y_r",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_frame",
+			"type": "vec4",
+			"values": [
+				0.0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_interlace_1080i",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_interlace_bff",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_interlace_detect_toggle",
+			"type": "vec4",
+			"values": [
+				1,
+				0.0,
+				0.0,
+				0.0
+			]
+		}
+	]
+}

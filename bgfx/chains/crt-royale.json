@@ -1,0 +1,1139 @@
+{
+	"name": "CRT-royale",
+	"author": "TroggleMonkey (port to MAME bgfx)",
+	"parameters": [
+		{
+			"name": "frame_counter",
+			"type": "frame",
+			"period": 2
+		}
+	],
+	"sliders": [
+		{
+			"type": "float",
+			"name": "crt_gamma",
+			"text": "Simulated CRT Gamma",
+			"default": 2.5,
+			"max": 5,
+			"min": 1,
+			"step": 0.025,
+			"format": "%1.3f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "lcd_gamma",
+			"text": "Your Display Gamma",
+			"default": 2.2,
+			"max": 5,
+			"min": 1,
+			"step": 0.025,
+			"format": "%1.3f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "levels_contrast",
+			"text": "Contrast",
+			"default": 1,
+			"max": 4,
+			"min": 0,
+			"step": 0.015625,
+			"format": "%1.4f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "halation_weight",
+			"text": "Halation Weight",
+			"default": 0,
+			"max": 1,
+			"min": 0,
+			"step": 0.005,
+			"format": "%1.3f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "diffusion_weight",
+			"text": "Diffusion Weight",
+			"default": 0.075,
+			"max": 1,
+			"min": 0,
+			"step": 0.005,
+			"format": "%1.3f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "bloom_underestimate_levels",
+			"text": "Bloom - Underestimate Levels",
+			"default": 0.8,
+			"max": 5,
+			"min": 0,
+			"step": 0.01,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "bloom_excess",
+			"text": "Bloom - Excess",
+			"default": 0,
+			"max": 1,
+			"min": 0,
+			"step": 0.005,
+			"format": "%1.3f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "beam_min_sigma",
+			"text": "Beam - Min Sigma",
+			"default": 0.02,
+			"max": 1,
+			"min": 0.005,
+			"step": 0.005,
+			"format": "%1.3f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "beam_max_sigma",
+			"text": "Beam - Max Sigma",
+			"default": 0.3,
+			"max": 1,
+			"min": 0.005,
+			"step": 0.005,
+			"format": "%1.3f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "beam_spot_power",
+			"text": "Beam - Spot Power",
+			"default": 0.33,
+			"max": 16,
+			"min": 0.01,
+			"step": 0.01,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "beam_min_shape",
+			"text": "Beam - Min Shape",
+			"default": 2,
+			"max": 32,
+			"min": 2,
+			"step": 0.1,
+			"format": "%1.1f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "beam_max_shape",
+			"text": "Beam - Max Shape",
+			"default": 4,
+			"max": 32,
+			"min": 2,
+			"step": 0.1,
+			"format": "%1.1f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "beam_shape_power",
+			"text": "Beam - Shape Power",
+			"default": 0.25,
+			"max": 16,
+			"min": 0.01,
+			"step": 0.01,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "beam_horiz_filter",
+			"text": "Beam - Horiz Filter",
+			"default": 0,
+			"max": 2,
+			"min": 0,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "beam_horiz_sigma",
+			"text": "Beam - Horiz Sigma",
+			"default": 0.35,
+			"max": 0.67,
+			"min": 0,
+			"step": 0.005,
+			"format": "%1.3f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "beam_horiz_linear_rgb_weight",
+			"text": "Beam - Horiz Linear RGB Weight",
+			"default": 1,
+			"max": 1,
+			"min": 0,
+			"step": 0.01,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "convergence_offset_x_r",
+			"text": "Convergence - Offset X Red",
+			"default": 0,
+			"max": 4,
+			"min": -4,
+			"step": 0.05,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "convergence_offset_x_g",
+			"text": "Convergence - Offset X Green",
+			"default": 0,
+			"max": 4,
+			"min": -4,
+			"step": 0.05,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "convergence_offset_x_b",
+			"text": "Convergence - Offset X Blue",
+			"default": 0,
+			"max": 4,
+			"min": -4,
+			"step": 0.05,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "convergence_offset_y_r",
+			"text": "Convergence - Offset Y Red",
+			"default": 0,
+			"max": 2,
+			"min": -2,
+			"step": 0.05,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "convergence_offset_y_g",
+			"text": "Convergence - Offset Y Green",
+			"default": 0,
+			"max": 2,
+			"min": -2,
+			"step": 0.05,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "convergence_offset_y_b",
+			"text": "Convergence - Offset Y Blue",
+			"default": 0,
+			"max": 2,
+			"min": -2,
+			"step": 0.05,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "mask_type",
+			"text": "Mask - Type",
+			"default": 1,
+			"max": 2,
+			"min": 0,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "mask_sample_mode_desired",
+			"text": "Mask - Sample Mode",
+			"default": 0,
+			"max": 2,
+			"min": 0,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "mask_specify_num_triads",
+			"text": "Mask - Specify Number of Triads",
+			"default": 0,
+			"max": 1,
+			"min": 0,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "mask_triad_size_desired",
+			"text": "Mask - Triad Size Desired",
+			"default": 3,
+			"max": 18,
+			"min": 1,
+			"step": 0.125,
+			"format": "%1.3f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "mask_num_triads_desired",
+			"text": "Mask - Number of Triads Desired",
+			"default": 480,
+			"max": 1920,
+			"min": 342,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "aa_subpixel_r_offset_x_runtime",
+			"text": "AA - Subpixel R Offset X",
+			"default": -0.333333333,
+			"max": 0.333333333,
+			"min": -0.333333333,
+			"step": 0.333333333,
+			"format": "%1.4f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "aa_subpixel_r_offset_y_runtime",
+			"text": "AA - Subpixel R Offset Y",
+			"default": 0,
+			"max": 0.333333333,
+			"min": -0.333333333,
+			"step": 0.333333333,
+			"format": "%1.4f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "aa_cubic_c",
+			"text": "AA - Cubic Sharpness",
+			"default": 0.5,
+			"max": 4,
+			"min": 0,
+			"step": 0.015625,
+			"format": "%1.4f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "aa_gauss_sigma",
+			"text": "AA - Gaussian Sigma",
+			"default": 0.5,
+			"max": 1,
+			"min": 0.0625,
+			"step": 0.015625,
+			"format": "%1.4f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "geom_mode_runtime",
+			"text": "Geometry - Mode",
+			"default": 0,
+			"max": 3,
+			"min": 0,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "geom_radius",
+			"text": "Geometry - Radius",
+			"default": 2,
+			"max": 1024,
+			"min": 0.16,
+			"step": 0.1,
+			"format": "%1.1f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "geom_view_dist",
+			"text": "Geometry - View Distance",
+			"default": 2,
+			"max": 1024,
+			"min": 0.5,
+			"step": 0.25,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "geom_tilt_angle_x",
+			"text": "Geometry - Tilt Angle X",
+			"default": 0,
+			"max": 3.14159265,
+			"min": -3.14159265,
+			"step": 0.0174532925,
+			"format": "%1.4f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "geom_tilt_angle_y",
+			"text": "Geometry - Tilt Angle Y",
+			"default": 0,
+			"max": 3.14159265,
+			"min": -3.14159265,
+			"step": 0.0174532925,
+			"format": "%1.4f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "geom_aspect_ratio_x",
+			"text": "Geometry - Aspect Ratio X",
+			"default": 432,
+			"max": 512,
+			"min": 1,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "geom_aspect_ratio_y",
+			"text": "Geometry - Aspect Ratio Y",
+			"default": 329,
+			"max": 512,
+			"min": 1,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "geom_overscan_x",
+			"text": "Geometry - Overscan X",
+			"default": 1,
+			"max": 4,
+			"min": 0.00390625,
+			"step": 0.00390625,
+			"format": "%1.4f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "geom_overscan_y",
+			"text": "Geometry - Overscan Y",
+			"default": 1,
+			"max": 4,
+			"min": 0.00390625,
+			"step": 0.00390625,
+			"format": "%1.4f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "border_size",
+			"text": "Border - Size",
+			"default": 0.015,
+			"max": 0.5,
+			"min": 1e-07,
+			"step": 0.005,
+			"format": "%1.3f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "border_darkness",
+			"text": "Border - Darkness",
+			"default": 2,
+			"max": 16,
+			"min": 0,
+			"step": 0.0625,
+			"format": "%1.4f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "border_compress",
+			"text": "Border - Compression",
+			"default": 2.5,
+			"max": 64,
+			"min": 1,
+			"step": 0.0625,
+			"format": "%1.4f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "interlace_detect_toggle",
+			"text": "Interlacing - Toggle",
+			"default": 1,
+			"max": 1,
+			"min": 0,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "interlace_bff",
+			"text": "Interlacing - Bottom Field First",
+			"default": 0,
+			"max": 1,
+			"min": 0,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "interlace_1080i",
+			"text": "Interlace - Detect 1080i",
+			"default": 0,
+			"max": 1,
+			"min": 0,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		}
+	],
+	"targets": [
+		{
+			"name": "orig_lin",
+			"mode": "guest",
+			"bilinear": false
+		},
+		{
+			"name": "vscan",
+			"mode": "native"
+		},
+		{
+			"name": "bloom_approx",
+			"mode": "guest"
+		},
+		{
+			"name": "blur_v",
+			"mode": "guest"
+		},
+		{
+			"name": "halation_blur",
+			"mode": "guest"
+		},
+		{
+			"name": "mask_v",
+			"mode": "native"
+		},
+		{
+			"name": "mask_resize",
+			"mode": "native",
+			"bilinear": false
+		},
+		{
+			"name": "masked_scanlines",
+			"mode": "native"
+		},
+		{
+			"name": "brightpass",
+			"mode": "native"
+		},
+		{
+			"name": "bloom_v",
+			"mode": "native"
+		},
+		{
+			"name": "bloom_h",
+			"mode": "native"
+		}
+	],
+	"passes": [
+		{
+			"effect": "crt-royale/p00",
+			"name": "1. Linearize CRT gamma / bob fields",
+			"uniforms": [
+				{
+					"uniform": "rp_crt_gamma",
+					"slider": "crt_gamma"
+				},
+				{
+					"uniform": "rp_frame",
+					"parameter": "frame_counter"
+				},
+				{
+					"uniform": "rp_interlace_1080i",
+					"slider": "interlace_1080i"
+				},
+				{
+					"uniform": "rp_interlace_bff",
+					"slider": "interlace_bff"
+				},
+				{
+					"uniform": "rp_interlace_detect_toggle",
+					"slider": "interlace_detect_toggle"
+				}
+			],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "screen"
+				}
+			],
+			"output": "orig_lin"
+		},
+		{
+			"effect": "crt-royale/p01",
+			"name": "2. Vertical scanlines / interlacing",
+			"uniforms": [
+				{
+					"uniform": "rp_beam_max_shape",
+					"slider": "beam_max_shape"
+				},
+				{
+					"uniform": "rp_beam_max_sigma",
+					"slider": "beam_max_sigma"
+				},
+				{
+					"uniform": "rp_beam_min_shape",
+					"slider": "beam_min_shape"
+				},
+				{
+					"uniform": "rp_beam_min_sigma",
+					"slider": "beam_min_sigma"
+				},
+				{
+					"uniform": "rp_beam_shape_power",
+					"slider": "beam_shape_power"
+				},
+				{
+					"uniform": "rp_beam_spot_power",
+					"slider": "beam_spot_power"
+				},
+				{
+					"uniform": "rp_convergence_offset_y_b",
+					"slider": "convergence_offset_y_b"
+				},
+				{
+					"uniform": "rp_convergence_offset_y_g",
+					"slider": "convergence_offset_y_g"
+				},
+				{
+					"uniform": "rp_convergence_offset_y_r",
+					"slider": "convergence_offset_y_r"
+				},
+				{
+					"uniform": "rp_frame",
+					"parameter": "frame_counter"
+				},
+				{
+					"uniform": "rp_interlace_1080i",
+					"slider": "interlace_1080i"
+				},
+				{
+					"uniform": "rp_interlace_bff",
+					"slider": "interlace_bff"
+				},
+				{
+					"uniform": "rp_interlace_detect_toggle",
+					"slider": "interlace_detect_toggle"
+				}
+			],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "orig_lin"
+				}
+			],
+			"output": "vscan"
+		},
+		{
+			"effect": "crt-royale/p02",
+			"name": "3. Bloom approximation",
+			"uniforms": [
+				{
+					"uniform": "rp_beam_max_sigma",
+					"slider": "beam_max_sigma"
+				},
+				{
+					"uniform": "rp_convergence_offset_x_b",
+					"slider": "convergence_offset_x_b"
+				},
+				{
+					"uniform": "rp_convergence_offset_x_g",
+					"slider": "convergence_offset_x_g"
+				},
+				{
+					"uniform": "rp_convergence_offset_x_r",
+					"slider": "convergence_offset_x_r"
+				},
+				{
+					"uniform": "rp_convergence_offset_y_b",
+					"slider": "convergence_offset_y_b"
+				},
+				{
+					"uniform": "rp_convergence_offset_y_g",
+					"slider": "convergence_offset_y_g"
+				},
+				{
+					"uniform": "rp_convergence_offset_y_r",
+					"slider": "convergence_offset_y_r"
+				},
+				{
+					"uniform": "rp_geom_aspect_ratio_x",
+					"slider": "geom_aspect_ratio_x"
+				},
+				{
+					"uniform": "rp_geom_aspect_ratio_y",
+					"slider": "geom_aspect_ratio_y"
+				},
+				{
+					"uniform": "rp_interlace_1080i",
+					"slider": "interlace_1080i"
+				},
+				{
+					"uniform": "rp_interlace_detect_toggle",
+					"slider": "interlace_detect_toggle"
+				},
+				{
+					"uniform": "rp_mask_num_triads_desired",
+					"slider": "mask_num_triads_desired"
+				},
+				{
+					"uniform": "rp_mask_specify_num_triads",
+					"slider": "mask_specify_num_triads"
+				},
+				{
+					"uniform": "rp_mask_triad_size_desired",
+					"slider": "mask_triad_size_desired"
+				}
+			],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "vscan"
+				},
+				{
+					"sampler": "ORIG_LINEARIZED",
+					"target": "orig_lin"
+				},
+				{
+					"sampler": "Original",
+					"target": "screen"
+				}
+			],
+			"output": "bloom_approx"
+		},
+		{
+			"effect": "crt-royale/p03",
+			"name": "4. Halation blur vertical",
+			"uniforms": [],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "bloom_approx"
+				}
+			],
+			"output": "blur_v"
+		},
+		{
+			"effect": "crt-royale/p04",
+			"name": "5. Halation blur horizontal",
+			"uniforms": [],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "blur_v"
+				}
+			],
+			"output": "halation_blur"
+		},
+		{
+			"effect": "crt-royale/p05",
+			"name": "6. Mask resize vertical",
+			"uniforms": [
+				{
+					"uniform": "rp_geom_aspect_ratio_x",
+					"slider": "geom_aspect_ratio_x"
+				},
+				{
+					"uniform": "rp_geom_aspect_ratio_y",
+					"slider": "geom_aspect_ratio_y"
+				},
+				{
+					"uniform": "rp_mask_num_triads_desired",
+					"slider": "mask_num_triads_desired"
+				},
+				{
+					"uniform": "rp_mask_sample_mode_desired",
+					"slider": "mask_sample_mode_desired"
+				},
+				{
+					"uniform": "rp_mask_specify_num_triads",
+					"slider": "mask_specify_num_triads"
+				},
+				{
+					"uniform": "rp_mask_triad_size_desired",
+					"slider": "mask_triad_size_desired"
+				},
+				{
+					"uniform": "rp_mask_type",
+					"slider": "mask_type"
+				}
+			],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "halation_blur"
+				},
+				{
+					"sampler": "mask_grille_texture_small",
+					"texture": "bgfx/chains/crt-royale/TileableLinearApertureGrille15Wide8And5d5SpacingResizeTo64.png"
+				},
+				{
+					"sampler": "mask_slot_texture_small",
+					"texture": "bgfx/chains/crt-royale/TileableLinearSlotMaskTall15Wide9And4d5Horizontal9d14VerticalSpacingResizeTo64.png"
+				},
+				{
+					"sampler": "mask_shadow_texture_small",
+					"texture": "bgfx/chains/crt-royale/TileableLinearShadowMaskEDPResizeTo64.png"
+				}
+			],
+			"output": "mask_v"
+		},
+		{
+			"effect": "crt-royale/p06",
+			"name": "7. Mask resize horizontal",
+			"uniforms": [
+				{
+					"uniform": "rp_mask_num_triads_desired",
+					"slider": "mask_num_triads_desired"
+				},
+				{
+					"uniform": "rp_mask_sample_mode_desired",
+					"slider": "mask_sample_mode_desired"
+				},
+				{
+					"uniform": "rp_mask_specify_num_triads",
+					"slider": "mask_specify_num_triads"
+				},
+				{
+					"uniform": "rp_mask_triad_size_desired",
+					"slider": "mask_triad_size_desired"
+				}
+			],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "mask_v"
+				}
+			],
+			"output": "mask_resize"
+		},
+		{
+			"effect": "crt-royale/p07",
+			"name": "8. Horizontal scanlines + mask",
+			"uniforms": [
+				{
+					"uniform": "rp_beam_horiz_filter",
+					"slider": "beam_horiz_filter"
+				},
+				{
+					"uniform": "rp_beam_horiz_linear_rgb_weight",
+					"slider": "beam_horiz_linear_rgb_weight"
+				},
+				{
+					"uniform": "rp_beam_horiz_sigma",
+					"slider": "beam_horiz_sigma"
+				},
+				{
+					"uniform": "rp_convergence_offset_x_b",
+					"slider": "convergence_offset_x_b"
+				},
+				{
+					"uniform": "rp_convergence_offset_x_g",
+					"slider": "convergence_offset_x_g"
+				},
+				{
+					"uniform": "rp_convergence_offset_x_r",
+					"slider": "convergence_offset_x_r"
+				},
+				{
+					"uniform": "rp_halation_weight",
+					"slider": "halation_weight"
+				},
+				{
+					"uniform": "rp_mask_num_triads_desired",
+					"slider": "mask_num_triads_desired"
+				},
+				{
+					"uniform": "rp_mask_sample_mode_desired",
+					"slider": "mask_sample_mode_desired"
+				},
+				{
+					"uniform": "rp_mask_specify_num_triads",
+					"slider": "mask_specify_num_triads"
+				},
+				{
+					"uniform": "rp_mask_triad_size_desired",
+					"slider": "mask_triad_size_desired"
+				},
+				{
+					"uniform": "rp_mask_type",
+					"slider": "mask_type"
+				}
+			],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "mask_resize"
+				},
+				{
+					"sampler": "mask_grille_texture_large",
+					"texture": "bgfx/chains/crt-royale/TileableLinearApertureGrille15Wide8And5d5Spacing.png"
+				},
+				{
+					"sampler": "mask_slot_texture_large",
+					"texture": "bgfx/chains/crt-royale/TileableLinearSlotMaskTall15Wide9And4d5Horizontal9d14VerticalSpacing.png"
+				},
+				{
+					"sampler": "mask_shadow_texture_large",
+					"texture": "bgfx/chains/crt-royale/TileableLinearShadowMaskEDP.png"
+				},
+				{
+					"sampler": "VERTICAL_SCANLINES",
+					"target": "vscan"
+				},
+				{
+					"sampler": "BLOOM_APPROX",
+					"target": "bloom_approx"
+				},
+				{
+					"sampler": "HALATION_BLUR",
+					"target": "halation_blur"
+				},
+				{
+					"sampler": "MASK_RESIZE",
+					"target": "mask_resize"
+				}
+			],
+			"output": "masked_scanlines"
+		},
+		{
+			"effect": "crt-royale/p08",
+			"name": "9. Brightpass",
+			"uniforms": [
+				{
+					"uniform": "rp_bloom_excess",
+					"slider": "bloom_excess"
+				},
+				{
+					"uniform": "rp_bloom_underestimate_levels",
+					"slider": "bloom_underestimate_levels"
+				},
+				{
+					"uniform": "rp_levels_contrast",
+					"slider": "levels_contrast"
+				},
+				{
+					"uniform": "rp_mask_num_triads_desired",
+					"slider": "mask_num_triads_desired"
+				},
+				{
+					"uniform": "rp_mask_sample_mode_desired",
+					"slider": "mask_sample_mode_desired"
+				},
+				{
+					"uniform": "rp_mask_specify_num_triads",
+					"slider": "mask_specify_num_triads"
+				},
+				{
+					"uniform": "rp_mask_triad_size_desired",
+					"slider": "mask_triad_size_desired"
+				},
+				{
+					"uniform": "rp_mask_type",
+					"slider": "mask_type"
+				}
+			],
+			"input": [
+				{
+					"sampler": "MASKED_SCANLINES",
+					"target": "masked_scanlines"
+				},
+				{
+					"sampler": "BLOOM_APPROX",
+					"target": "bloom_approx"
+				}
+			],
+			"output": "brightpass"
+		},
+		{
+			"effect": "crt-royale/p09",
+			"name": "10. Bloom vertical",
+			"uniforms": [
+				{
+					"uniform": "rp_mask_num_triads_desired",
+					"slider": "mask_num_triads_desired"
+				},
+				{
+					"uniform": "rp_mask_sample_mode_desired",
+					"slider": "mask_sample_mode_desired"
+				},
+				{
+					"uniform": "rp_mask_specify_num_triads",
+					"slider": "mask_specify_num_triads"
+				},
+				{
+					"uniform": "rp_mask_triad_size_desired",
+					"slider": "mask_triad_size_desired"
+				}
+			],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "brightpass"
+				}
+			],
+			"output": "bloom_v"
+		},
+		{
+			"effect": "crt-royale/p10",
+			"name": "11. Bloom horizontal + reconstitute",
+			"uniforms": [
+				{
+					"uniform": "rp_diffusion_weight",
+					"slider": "diffusion_weight"
+				},
+				{
+					"uniform": "rp_levels_contrast",
+					"slider": "levels_contrast"
+				},
+				{
+					"uniform": "rp_mask_num_triads_desired",
+					"slider": "mask_num_triads_desired"
+				},
+				{
+					"uniform": "rp_mask_sample_mode_desired",
+					"slider": "mask_sample_mode_desired"
+				},
+				{
+					"uniform": "rp_mask_specify_num_triads",
+					"slider": "mask_specify_num_triads"
+				},
+				{
+					"uniform": "rp_mask_triad_size_desired",
+					"slider": "mask_triad_size_desired"
+				},
+				{
+					"uniform": "rp_mask_type",
+					"slider": "mask_type"
+				}
+			],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "bloom_v"
+				},
+				{
+					"sampler": "HALATION_BLUR",
+					"target": "halation_blur"
+				},
+				{
+					"sampler": "BRIGHTPASS",
+					"target": "brightpass"
+				},
+				{
+					"sampler": "MASKED_SCANLINES",
+					"target": "masked_scanlines"
+				}
+			],
+			"output": "bloom_h"
+		},
+		{
+			"effect": "crt-royale/p11",
+			"name": "12. Geometry + antialiasing (final)",
+			"uniforms": [
+				{
+					"uniform": "rp_aa_cubic_c",
+					"slider": "aa_cubic_c"
+				},
+				{
+					"uniform": "rp_aa_gauss_sigma",
+					"slider": "aa_gauss_sigma"
+				},
+				{
+					"uniform": "rp_border_compress",
+					"slider": "border_compress"
+				},
+				{
+					"uniform": "rp_border_darkness",
+					"slider": "border_darkness"
+				},
+				{
+					"uniform": "rp_border_size",
+					"slider": "border_size"
+				},
+				{
+					"uniform": "rp_frame",
+					"parameter": "frame_counter"
+				},
+				{
+					"uniform": "rp_geom_mode_runtime",
+					"slider": "geom_mode_runtime"
+				},
+				{
+					"uniform": "rp_geom_overscan_x",
+					"slider": "geom_overscan_x"
+				},
+				{
+					"uniform": "rp_geom_overscan_y",
+					"slider": "geom_overscan_y"
+				},
+				{
+					"uniform": "rp_geom_radius",
+					"slider": "geom_radius"
+				},
+				{
+					"uniform": "rp_geom_tilt_angle_x",
+					"slider": "geom_tilt_angle_x"
+				},
+				{
+					"uniform": "rp_geom_tilt_angle_y",
+					"slider": "geom_tilt_angle_y"
+				},
+				{
+					"uniform": "rp_geom_view_dist",
+					"slider": "geom_view_dist"
+				},
+				{
+					"uniform": "rp_lcd_gamma",
+					"slider": "lcd_gamma"
+				}
+			],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "bloom_h"
+				}
+			],
+			"output": "output"
+		}
+	]
+}

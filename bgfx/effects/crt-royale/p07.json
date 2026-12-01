@@ -1,0 +1,310 @@
+{
+	"blend": {
+		"equation": "add",
+		"srcColor": "1",
+		"dstColor": "0",
+		"srcAlpha": "1",
+		"dstAlpha": "0"
+	},
+	"depth": {
+		"function": "always",
+		"writeenable": false
+	},
+	"cull": {
+		"mode": "none"
+	},
+	"write": {
+		"rgb": true,
+		"alpha": true
+	},
+	"vertex": "chains/crt-royale/vs_p07",
+	"fragment": "chains/crt-royale/fs_p07",
+	"uniforms": [
+		{
+			"name": "u_tex_size0",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_tex_size1",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_tex_size2",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_tex_size3",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_tex_size4",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_tex_size5",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_tex_size6",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_tex_size7",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_source_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_quad_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_inv_view_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Source",
+			"type": "int",
+			"values": [
+				0
+			]
+		},
+		{
+			"name": "mask_grille_texture_large",
+			"type": "int",
+			"values": [
+				1
+			]
+		},
+		{
+			"name": "mask_slot_texture_large",
+			"type": "int",
+			"values": [
+				2
+			]
+		},
+		{
+			"name": "mask_shadow_texture_large",
+			"type": "int",
+			"values": [
+				3
+			]
+		},
+		{
+			"name": "VERTICAL_SCANLINES",
+			"type": "int",
+			"values": [
+				4
+			]
+		},
+		{
+			"name": "BLOOM_APPROX",
+			"type": "int",
+			"values": [
+				5
+			]
+		},
+		{
+			"name": "HALATION_BLUR",
+			"type": "int",
+			"values": [
+				6
+			]
+		},
+		{
+			"name": "MASK_RESIZE",
+			"type": "int",
+			"values": [
+				7
+			]
+		},
+		{
+			"name": "rp_beam_horiz_filter",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_beam_horiz_linear_rgb_weight",
+			"type": "vec4",
+			"values": [
+				1,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_beam_horiz_sigma",
+			"type": "vec4",
+			"values": [
+				0.35,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_convergence_offset_x_b",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_convergence_offset_x_g",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_convergence_offset_x_r",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_halation_weight",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_num_triads_desired",
+			"type": "vec4",
+			"values": [
+				480,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_sample_mode_desired",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_specify_num_triads",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_triad_size_desired",
+			"type": "vec4",
+			"values": [
+				3,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_type",
+			"type": "vec4",
+			"values": [
+				1,
+				0.0,
+				0.0,
+				0.0
+			]
+		}
+	]
+}

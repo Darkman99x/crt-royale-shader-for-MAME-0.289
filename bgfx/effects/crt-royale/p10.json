@@ -1,0 +1,192 @@
+{
+	"blend": {
+		"equation": "add",
+		"srcColor": "1",
+		"dstColor": "0",
+		"srcAlpha": "1",
+		"dstAlpha": "0"
+	},
+	"depth": {
+		"function": "always",
+		"writeenable": false
+	},
+	"cull": {
+		"mode": "none"
+	},
+	"write": {
+		"rgb": true,
+		"alpha": true
+	},
+	"vertex": "chains/crt-royale/vs_p10",
+	"fragment": "chains/crt-royale/fs_p10",
+	"uniforms": [
+		{
+			"name": "u_tex_size0",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_tex_size1",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_tex_size2",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_tex_size3",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_source_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_quad_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_inv_view_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Source",
+			"type": "int",
+			"values": [
+				0
+			]
+		},
+		{
+			"name": "HALATION_BLUR",
+			"type": "int",
+			"values": [
+				1
+			]
+		},
+		{
+			"name": "BRIGHTPASS",
+			"type": "int",
+			"values": [
+				2
+			]
+		},
+		{
+			"name": "MASKED_SCANLINES",
+			"type": "int",
+			"values": [
+				3
+			]
+		},
+		{
+			"name": "rp_diffusion_weight",
+			"type": "vec4",
+			"values": [
+				0.075,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_levels_contrast",
+			"type": "vec4",
+			"values": [
+				1,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_num_triads_desired",
+			"type": "vec4",
+			"values": [
+				480,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_sample_mode_desired",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_specify_num_triads",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_triad_size_desired",
+			"type": "vec4",
+			"values": [
+				3,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_mask_type",
+			"type": "vec4",
+			"values": [
+				1,
+				0.0,
+				0.0,
+				0.0
+			]
+		}
+	]
+}

@@ -1,0 +1,211 @@
+{
+	"blend": {
+		"equation": "add",
+		"srcColor": "1",
+		"dstColor": "0",
+		"srcAlpha": "1",
+		"dstAlpha": "0"
+	},
+	"depth": {
+		"function": "always",
+		"writeenable": false
+	},
+	"cull": {
+		"mode": "none"
+	},
+	"write": {
+		"rgb": true,
+		"alpha": true
+	},
+	"vertex": "chains/crt-royale/vs_p11",
+	"fragment": "chains/crt-royale/fs_p11",
+	"uniforms": [
+		{
+			"name": "u_tex_size0",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_source_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_quad_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "u_inv_view_dims",
+			"type": "vec4",
+			"values": [
+				1.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Source",
+			"type": "int",
+			"values": [
+				0
+			]
+		},
+		{
+			"name": "rp_aa_cubic_c",
+			"type": "vec4",
+			"values": [
+				0.5,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_aa_gauss_sigma",
+			"type": "vec4",
+			"values": [
+				0.5,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_border_compress",
+			"type": "vec4",
+			"values": [
+				2.5,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_border_darkness",
+			"type": "vec4",
+			"values": [
+				2,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_border_size",
+			"type": "vec4",
+			"values": [
+				0.015,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_frame",
+			"type": "vec4",
+			"values": [
+				0.0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_geom_mode_runtime",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_geom_overscan_x",
+			"type": "vec4",
+			"values": [
+				1,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_geom_overscan_y",
+			"type": "vec4",
+			"values": [
+				1,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_geom_radius",
+			"type": "vec4",
+			"values": [
+				2,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_geom_tilt_angle_x",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_geom_tilt_angle_y",
+			"type": "vec4",
+			"values": [
+				0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_geom_view_dist",
+			"type": "vec4",
+			"values": [
+				2,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "rp_lcd_gamma",
+			"type": "vec4",
+			"values": [
+				2.2,
+				0.0,
+				0.0,
+				0.0
+			]
+		}
+	]
+}

@@ -1,0 +1,164 @@
+{
+	"name": "xBR-lv2 multipass (test)",
+	"author": "Hyllian (port to MAME bgfx)",
+	"parameters": [
+		{
+			"name": "frame_counter",
+			"type": "frame",
+			"period": 2
+		}
+	],
+	"sliders": [
+		{
+			"type": "float",
+			"name": "SMALL_DETAILS",
+			"text": "XBR - MODE (VANILLA | SMALL DETAILS)",
+			"default": 0,
+			"max": 1,
+			"min": 0,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "WP4",
+			"text": "XBR - SMOOTHNESS LOCAL WEIGHT",
+			"default": 1,
+			"max": 1,
+			"min": 0,
+			"step": 0.2,
+			"format": "%1.1f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "KA",
+			"text": "XBR - SMOOTHNESS THRESHOLD",
+			"default": 1,
+			"max": 1,
+			"min": 0,
+			"step": 0.05,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "XBR_EQ_THRESHOLD",
+			"text": "XBR - COLOR DISTINCTION THRESHOLD",
+			"default": 0.26,
+			"max": 1,
+			"min": 0,
+			"step": 0.01,
+			"format": "%1.2f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "FD",
+			"text": "XBR - DITHERING/SMOOTHNESS COMPROMISE (MEDIUM | HIGH)",
+			"default": 0,
+			"max": 1,
+			"min": 0,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		},
+		{
+			"type": "float",
+			"name": "XBR_BLENDING",
+			"text": "BLENDING [ NOBLEND | AA ]",
+			"default": 1,
+			"max": 1,
+			"min": 0,
+			"step": 1,
+			"format": "%1.0f",
+			"screen": "raster"
+		}
+	],
+	"targets": [
+		{
+			"name": "xbr_src",
+			"mode": "guest",
+			"bilinear": false
+		},
+		{
+			"name": "xbr_info",
+			"mode": "guest",
+			"bilinear": false
+		},
+		{
+			"name": "xbr_out",
+			"mode": "native",
+			"bilinear": false
+		}
+	],
+	"passes": [
+		{
+			"effect": "crt-royale/x00",
+			"name": "xBR 1. Copy input (stock)",
+			"uniforms": [],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "screen"
+				}
+			],
+			"output": "xbr_src"
+		},
+		{
+			"effect": "crt-royale/x01",
+			"name": "xBR 2. Edge detection (lv2 pass0)",
+			"uniforms": [
+				{
+					"uniform": "rp_FD",
+					"slider": "FD"
+				},
+				{
+					"uniform": "rp_KA",
+					"slider": "KA"
+				},
+				{
+					"uniform": "rp_SMALL_DETAILS",
+					"slider": "SMALL_DETAILS"
+				},
+				{
+					"uniform": "rp_WP4",
+					"slider": "WP4"
+				},
+				{
+					"uniform": "rp_XBR_EQ_THRESHOLD",
+					"slider": "XBR_EQ_THRESHOLD"
+				}
+			],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "xbr_src"
+				}
+			],
+			"output": "xbr_info"
+		},
+		{
+			"effect": "crt-royale/x02",
+			"name": "xBR 3. Interpolation (lv2 pass1)",
+			"uniforms": [
+				{
+					"uniform": "rp_XBR_BLENDING",
+					"slider": "XBR_BLENDING"
+				}
+			],
+			"input": [
+				{
+					"sampler": "Source",
+					"target": "xbr_info"
+				},
+				{
+					"sampler": "XbrSource",
+					"target": "xbr_src"
+				}
+			],
+			"output": "output"
+		}
+	]
+}
