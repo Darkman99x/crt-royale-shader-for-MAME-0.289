@@ -1,4 +1,4 @@
-CRT-ROYALE для MAME (bgfx) - порт, проверяется поэтапно
+CRT-ROYALE для MAME (bgfx) - порт RetroArch
 =========================================================
 Порт шейдера crt-royale (TroggleMonkey, версия libretro slang) в цепочку bgfx.
 46 параметров RetroArch стали слайдерами (имена, значения по умолчанию, диапазоны - из
