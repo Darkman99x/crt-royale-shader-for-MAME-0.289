@@ -66,5 +66,3 @@ bind-shader-params.h). Проходов 12, как в crt-royale.slangp.
   размеры входных текстур из u_tex_sizeN.
 
 Оригинальный шейдер: (c) 2014 TroggleMonkey, GPL v2 или новее.
-
-![1](https://raw.githubusercontent.com/Darkman99x/crt-royale-shader-for-MAME-0.289/blob/main/screenshots/config-1.png)
