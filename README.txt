@@ -66,3 +66,5 @@ bind-shader-params.h). Проходов 12, как в crt-royale.slangp.
   размеры входных текстур из u_tex_sizeN.
 
 Оригинальный шейдер: (c) 2014 TroggleMonkey, GPL v2 или новее.
+
+![Configuration screenshot](./screenshots/config-1.png)
