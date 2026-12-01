@@ -66,3 +66,58 @@ bind-shader-params.h). Проходов 12, как в crt-royale.slangp.
   размеры входных текстур из u_tex_sizeN.
 
 Оригинальный шейдер: (c) 2014 TroggleMonkey, GPL v2 или новее.
+
+
+<h2 align="center">Screenshots</h2>
+
+<h3 align="center">Configuration</h3>
+<table>
+  <tr>
+    <td width="33%"><img src="screenshots/config-1.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/config-2.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/config-3.png" width="100%"></td>
+  </tr>
+</table>
+
+<h3 align="center">Mortal Kombat 3</h3>
+<table>
+  <tr>
+    <td width="33%"><img src="screenshots/game-mk-1.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-mk-2.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-mk-3.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="33%"><img src="screenshots/game-mk-4.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-mk-5.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-mk-6.png" width="100%"></td>
+  </tr>
+</table>
+
+<h3 align="center">Street Fighter</h3>
+<table>
+  <tr>
+    <td width="33%"><img src="screenshots/game-sf-1.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-sf-2.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-sf-3.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="33%"><img src="screenshots/game-sf-4.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-sf-5.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-sf-6.png" width="100%"></td>
+  </tr>
+</table>
+
+<h3 align="center">WWF</h3>
+<table>
+  <tr>
+    <td width="33%"><img src="screenshots/game-wwf-1.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-wwf-2.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-wwf-3.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="33%"><img src="screenshots/game-wwf-4.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-wwf-5.png" width="100%"></td>
+    <td width="33%"><img src="screenshots/game-wwf-6.png" width="100%"></td>
+  </tr>
+</table>
+
